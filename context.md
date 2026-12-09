@@ -4,7 +4,7 @@
 # CONTEXT — Quantum Neural Network Optimisation (compressed handoff; supersedes reading full docs)
 
 ## Project
-VIT Chennai, Software Engineering, 2026-27. Team: Tarun Garg (24BCE5084), Nigam Anand Nayak (24BCE5202), Shivam Kumar (24BCE1001); guide Dr. Ilakiyaselvan N.
+Owner: Tarun Garg.
 Goal: reproducible hybrid quantum–classical benchmark comparing 5 optimisers on one small variational classifier, with explicit shot/circuit-eval accounting. **No quantum-advantage claims.**
 Doc lineage: Proposal (broad vision) → DA1 (survey + math + code + preliminary results) → DA2 (current: full methodology). **DA2 supersedes DA1 on any conflict.**
 

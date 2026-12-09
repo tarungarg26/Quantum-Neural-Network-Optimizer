@@ -1,5 +1,5 @@
 """
-qnnbench — Live Demo for Teacher Presentation
+qnnbench — Live Demo
 ==============================================
 Demonstrates switching between:
   Mode 1: Quantum Analytic  (shots=None, exact statevector, no noise)
@@ -226,10 +226,9 @@ def main():
                         help="Run all modes without pausing")
     args = parser.parse_args()
 
-    print_banner("QNNBENCH — Live Demo for Teacher Presentation", fill="#")
+    print_banner("QNNBENCH — Live Demo", fill="#")
     print("  Project : Quantum Neural Network Optimisation Benchmark")
-    print("  Team    : Tarun Garg · Nigam Anand Nayak · Shivam Kumar")
-    print("  Guide   : Dr. Ilakiyaselvan N. | VIT Chennai | 2026-27")
+    print("  Author  : Tarun Garg")
     print()
     print("  SWITCHING MECHANISM:")
     print("    shots=None  -->  MODE 1 (Analytic statevector, exact, fast)")

@@ -9,9 +9,7 @@
 
 > **A Rigorous Empirical Benchmark and Interactive Visualizer for First- and Second-Order Optimizers on Parameterized Quantum Circuits Under Finite-Shot Noise.**
 
-Developed at **Vellore Institute of Technology (VIT Chennai)**  
-**Authors**: Tarun Garg · Nigam Anand Nayak · Shivam Kumar  
-**Project Guide**: Dr. Ilakiyaselvan N. (2026–2027)
+**Author**: [Tarun Garg](https://github.com/tarungarg26)
 
 ---
 
@@ -179,16 +177,9 @@ pytest tests/ -v
 
 ---
 
-## 👥 Authors & Academic Context
+## 👤 Author
 
-* **Project**: Quantum Neural Network Optimization Benchmark (QNNO)
-* **Institution**: School of Computer Science and Engineering (SCOPE), **Vellore Institute of Technology, Chennai**
-* **Academic Year**: 2026–2027
-* **Team Members**:
-  - **Tarun Garg** ([@tarungarg26](https://github.com/tarungarg26))
-  - **Nigam Anand Nayak**
-  - **Shivam Kumar**
-* **Project Supervisor**: **Dr. Ilakiyaselvan N.**
+* **Tarun Garg** ([@tarungarg26](https://github.com/tarungarg26))
 
 ---
 

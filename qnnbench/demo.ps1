@@ -1,5 +1,5 @@
 # =============================================================================
-# qnnbench — Live Demo Script for Teacher Presentation
+# qnnbench — Live Demo Script
 # Run from: D:\QNNO\qnnbench\
 #
 # Usage:

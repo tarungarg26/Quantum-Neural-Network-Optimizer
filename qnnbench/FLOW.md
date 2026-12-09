@@ -1,7 +1,6 @@
 # QNNBENCH — Complete System Flow
 
-> **Team:** Tarun Garg (24BCE5084), Nigam Anand Nayak (24BCE5202), Shivam Kumar (24BCE1001)
-> **Guide:** Dr. Ilakiyaselvan N. · VIT Chennai · Software Engineering 2026-27
+> **Author:** Tarun Garg
 
 ---
 
